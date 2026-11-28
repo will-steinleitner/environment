@@ -1,0 +1,18 @@
+[user]
+	  email = w.steinleitner@icloud.com
+	  name = will-steinleitner
+
+[core]
+    autocrlf = input
+    excludesfile = ~/.gitignore
+    pager = delta
+
+[interactive]
+    diffFilter = delta --color-only
+
+[delta]
+    side-by-side = true
+    light = true      
+
+[merge]
+    conflictStyle = zdiff3
