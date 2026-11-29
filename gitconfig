@@ -16,3 +16,8 @@
 
 [merge]
     conflictStyle = zdiff3
+
+[push]
+    default = simple
+    autoSetupRemote = true
+    followTags = true
