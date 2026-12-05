@@ -1,7 +1,7 @@
 .DEFAULT_GOAL := help
 
 .PHONY: all
-all: brew brew-min brew-font ohmyzsh ohmyzsh-plugins dotfiles ## Set up the development environment.
+all: brew brew-min brew-font brew-update ohmyzsh ohmyzsh-plugins dotfiles ## Set up the development environment.
 
 .PHONY: brew
 brew: ## Install Homebrew. 
@@ -27,6 +27,11 @@ brew-min: brew ## Install minimal development environment.
 .PHONY: brew-font
 brew-font: brew ## Install fonts via Homebrew.
 	brew install --cask font-jetbrains-mono-nerd-font
+
+.PHONY: brew-update
+brew-update: brew ## Update Homebrew and all installed packages.
+	brew update
+	brew upgrade
 
 .PHONY: dotfiles
 dotfiles: ## Link the dotfiles.
