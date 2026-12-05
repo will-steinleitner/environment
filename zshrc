@@ -13,6 +13,7 @@ export LS_COLORS="di=38;5;68"
 
 # Oh My Zsh installation path
 export ZSH="$HOME/.oh-my-zsh"
+export ZSH_COMPDUMP=$ZSH/cache/.zcompdump-$HOST
 
 zstyle ':omz:update' mode auto # update automatically without asking
 zstyle ':omz:update' frequency 13
