@@ -21,6 +21,9 @@ zstyle ':omz:update' frequency 13
 # Oh My Zsh plugins
 plugins=(git zsh-autosuggestions fzf sudo globalias zsh-syntax-highlighting)
 
+# Exclude aliases from automatic expansion
+GLOBALIAS_FILTER_VALUES=(ls)
+
 # Load Config 
 source $ZSH/oh-my-zsh.sh
 for config (~/.zsh/*.zsh) source $config
