@@ -36,14 +36,14 @@ brew-update: brew ## Update Homebrew and all installed packages.
 .PHONY: dotfiles
 dotfiles: ## Link the dotfiles.
 	mkdir -p $(HOME)/.config
-	ln -sfn $(CURDIR)/.zshrc $(HOME)/.zshrc;
+	ln -sfn $(CURDIR)/zshrc $(HOME)/.zshrc;
 	ln -sfn $(CURDIR)/zsh $(HOME)/.zsh;
 	ln -sfn $(CURDIR)/gitconfig $(HOME)/.gitconfig;
 	ln -sfn $(CURDIR)/gitignore $(HOME)/.gitignore;
 	ln -sfn $(CURDIR)/ghostty $(HOME)/.config/ghostty;
 	ln -sfn $(CURDIR)/nvim $(HOME)/.config/nvim;
 	ln -sfn $(CURDIR)/starship.toml $(HOME)/.config/starship.toml;
-	ln -sfn $(CURDIR)/.hushlogin $(HOME)/.hushlogin;
+	ln -sfn $(CURDIR)/hushlogin $(HOME)/.hushlogin;
 
 .PHONY: ohmyzsh
 ohmyzsh: ## Install Oh My Zsh.
