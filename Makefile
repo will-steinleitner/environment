@@ -23,6 +23,7 @@ brew-min: brew ## Install minimal development environment.
 	brew install ghostty
 	brew install neovim 
 	brew install starship
+	brew install backlog-md
 
 .PHONY: brew-font
 brew-font: brew ## Install fonts via Homebrew.
