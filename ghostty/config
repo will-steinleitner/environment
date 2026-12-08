@@ -7,6 +7,9 @@ background-opacity = 0.85
 background-blur-radius = 15 
 cursor-color = 1a1a1a
 cursor-style = block
+cursor-style-blink = true 
+shell-integration-features = no-cursor
+cursor-opacity = 0.8
 
 # keybinds
 keybind = shift+j=previous_tab
